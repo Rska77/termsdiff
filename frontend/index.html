@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TermsDiff - did the terms materially change?</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>TermsDiff</h1>
+  <p class="tagline">Validators snapshot what a terms page means, not what it
+  looks like. A later check diffs a fresh consensus reading against the
+  baseline and names every material change: entitlement downgraded, KYC
+  added, deadline removed, disclaimer appeared.</p>
+  <p id="mode-banner" class="banner"></p>
+</header>
+
+<main>
+  <section>
+    <h2>Watch a terms page</h2>
+    <p>Snapshot records the baseline reading. Check takes a fresh reading and
+    stores the diff without moving the baseline, so the evidence of what
+    changed is preserved.</p>
+    <div class="row">
+      <input id="watch-url" type="url" placeholder="https://project.example/terms"
+             autocomplete="off" spellcheck="false">
+      <button id="snapshot-button">Snapshot baseline</button>
+      <button id="check-button">Check for changes</button>
+    </div>
+    <label class="check">
+      <input id="allow-resnapshot" type="checkbox">
+      Record a new baseline even if this URL already has one
+    </label>
+    <p id="watch-status" class="status" role="status"></p>
+  </section>
+
+  <section>
+    <h2>Look up a page</h2>
+    <div class="row">
+      <input id="lookup-url" type="url" placeholder="https://project.example/terms"
+             autocomplete="off" spellcheck="false">
+      <button id="lookup-button">Show checks</button>
+    </div>
+    <div id="lookup-result"></div>
+  </section>
+
+  <section>
+    <h2 id="registry-title">Recent checks</h2>
+    <div id="stats" class="stats"></div>
+    <div id="registry"></div>
+  </section>
+
+  <section>
+    <h2>How a diff is decided</h2>
+    <ol>
+      <li>Validators fetch the page themselves and answer only in a closed
+      vocabulary: six core fields and six evidence flags.</li>
+      <li>Core fields must match exactly across validators; one borderline
+      flag may differ.</li>
+      <li>The classification is fixed deterministic code with named changes
+      and weights. The model never decides whether a change is material,
+      so anyone can recompute a verdict from two stored readings.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>TermsDiff records what a page meant when validators read it. A check
+  that finds no material change is a result, not a failure. Nothing here is
+  legal or financial advice.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+test_core_mismatch_never_agrees (test_termsdiff.Agreement.test_core_mismatch_never_agrees) ... ok
+test_one_flag_slack_but_not_two (test_termsdiff.Agreement.test_one_flag_slack_but_not_two) ... ok
+test_extra_keys_dropped_and_case_normalised (test_termsdiff.Canonicalize.test_extra_keys_dropped_and_case_normalised) ... ok
+test_missing_flag_rejected (test_termsdiff.Canonicalize.test_missing_flag_rejected) ... ok
+test_out_of_vocabulary_rejected (test_termsdiff.Canonicalize.test_out_of_vocabulary_rejected) ... ok
+test_disclaimer_landing_is_critical (test_termsdiff.Diff.test_disclaimer_landing_is_critical) ... ok
+test_identical_readings_no_material_change (test_termsdiff.Diff.test_identical_readings_no_material_change) ... ok
+test_improvement_only (test_termsdiff.Diff.test_improvement_only) ... ok
+test_kyc_and_deadline_loss_is_material (test_termsdiff.Diff.test_kyc_and_deadline_loss_is_material) ... ok
+test_mixed_change_reports_adverse_verdict (test_termsdiff.Diff.test_mixed_change_reports_adverse_verdict) ... ok
+test_paid_entry_added_is_critical (test_termsdiff.Diff.test_paid_entry_added_is_critical) ... ok
+test_reward_removed_is_material (test_termsdiff.Diff.test_reward_removed_is_material) ... ok
+test_rejects_non_http_and_hostless (test_termsdiff.NormalizeUrl.test_rejects_non_http_and_hostless) ... ok
+test_tracking_fragment_and_case (test_termsdiff.NormalizeUrl.test_tracking_fragment_and_case) ... ok
+test_check_does_not_move_baseline (test_termsdiff.Registry.test_check_does_not_move_baseline) ... ok
+test_check_without_baseline_rejected (test_termsdiff.Registry.test_check_without_baseline_rejected) ... ok
+test_duplicate_baseline_rejected_without_flag (test_termsdiff.Registry.test_duplicate_baseline_rejected_without_flag) ... ok
+test_history_and_stats (test_termsdiff.Registry.test_history_and_stats) ... ok
+test_snapshot_then_check_material_change (test_termsdiff.Registry.test_snapshot_then_check_material_change) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.002s
+
+OK
+
+✔ identical readings: no material change (1.361984ms)
+✔ disclaimer landing is critical (0.355995ms)
+✔ kyc added + deadline removed is material, severity 55 (0.196274ms)
+✔ improvement only (0.347592ms)
+✔ paid entry added is critical (0.263385ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 211.162453

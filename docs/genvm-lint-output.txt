@@ -1,0 +1,5 @@
+
+✓ Lint passed (3 checks)
+✓ Validation passed
+  Contract: TermsDiff
+  Methods: 9 (7 view, 2 write)
